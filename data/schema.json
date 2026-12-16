@@ -1,0 +1,110 @@
+{
+  "repo": "global-esports-earnings-players-teams",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "highest_earning_players.parquet",
+      "rows": 1000,
+      "bytes": 25220,
+      "columns": [
+        {
+          "column": "PlayerId",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "NameFirst",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "NameLast",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "CurrentHandle",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "CountryCode",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TotalUSDPrize",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Game",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Genre",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "highest_earning_teams.parquet",
+      "rows": 928,
+      "bytes": 14635,
+      "columns": [
+        {
+          "column": "TeamId",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TeamName",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TotalUSDPrize",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TotalTournaments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Game",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Genre",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "country-and-continent-codes-list.parquet",
+      "rows": 262,
+      "bytes": 5591,
+      "columns": [
+        {
+          "column": "Continent_Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Continent_Code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country_Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Two_Letter_Country_Code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Three_Letter_Country_Code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country_Number",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
